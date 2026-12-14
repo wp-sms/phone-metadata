@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.07",
+  "version": "2026.12.14",
   "source": "libphonenumber",
-  "generated_at": "2026-12-07T17:56:19.627Z",
+  "generated_at": "2026-12-14T23:57:32.027Z",
   "territories": {
     "AC": {
       "country_code": "247",
